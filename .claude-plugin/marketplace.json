@@ -1,0 +1,12 @@
+{
+  "name": "paper-trail",
+  "owner": {
+    "name": "alice-does-coding"
+  },
+  "plugins": [
+    {
+      "name": "paper-trail",
+      "source": "./"
+    }
+  ]
+}

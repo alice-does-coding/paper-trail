@@ -1,0 +1,9 @@
+{
+  "name": "paper-trail",
+  "version": "0.1.0",
+  "description": "Files pasted text, PDFs and screenshots into a case folder, with a plain ASCII copy beside each one",
+  "author": {
+    "name": "alice-does-coding"
+  },
+  "license": "MIT"
+}
